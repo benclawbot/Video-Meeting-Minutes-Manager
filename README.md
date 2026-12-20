@@ -1,6 +1,6 @@
 # MeetingMind — Video Meeting Minutes Manager
 
-![Video Meeting Minutes · Project House](assets/project-house-hero.svg)
+![Video Meeting Minutes · Project House](assets/project-house-research-hero.webp)
 
 
 MeetingMind turns recorded video or audio meetings into structured minutes with a live preview and DOCX export.
