@@ -18,7 +18,7 @@
     "@ffmpeg/ffmpeg": "^0.12.15",
     "@openai-oauth/openai-client": "2.0.0",
     "@openai-oauth/react": "2.0.0",
-    "docx": "8.5.0",
+    "docx": "9.18.0",
     "file-saver": "2.0.5",
     "lucide-react": "^0.564.0",
     "openai": "6.46.0",
